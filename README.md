@@ -85,6 +85,11 @@ A customized browser experiment where hand gestures control real-time neon visua
 
 **Tech:** JavaScript · Three.js · MediaPipe · WebGL
 
+### 🎨 [Living ASCII Portrait](https://github.com/abhinavbijagare/living-ascii-portrait)
+An interactive ASCII-art portrait that comes to life, rendering an image as dynamic, animated text characters.
+
+**Tech:** JavaScript · HTML · CSS
+
 ### ♻️ [BinBuddy](https://github.com/abhinavbijagare/BinBuddy)
 An e-waste recycling platform concept that helps users locate recycling centres, schedule pickups and learn responsible disposal.
 
