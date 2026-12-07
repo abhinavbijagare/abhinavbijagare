@@ -122,7 +122,7 @@ A Python project that converts written text into spoken audio.
 
 I'm interested in learning, building useful products and collaborating with other developers.
 
-- **Portfolio:** [my-portfolio-wheat-delta-30.vercel.app](https://my-portfolio-wheat-delta-30.vercel.app/)
+- **Portfolio:** [abhinavbijagare.vercel.app](https://my-portfolio-wheat-delta-30.vercel.app/)
 - **LinkedIn:** [linkedin.com/in/abhinav-bijagare](https://www.linkedin.com/in/abhinav-bijagare/)
 - **Email:** [abhinav.bijagare@gmail.com](mailto:abhinav.bijagare@gmail.com)
 - **GitHub:** [github.com/abhinavbijagare](https://github.com/abhinavbijagare)
