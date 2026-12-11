@@ -1,7 +1,8 @@
 <!-- Profile README for Abhinav Bijagare -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Welcome%20To%20My%20Github%20Profile!!&fontSize=42&fontColor=ffffff&fontAlignY=36&animation=fadeIn" width="100%" alt="Welcome to my GitHub Profile" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:2563eb&height=190&section=header&text=Welcome%20To%20My%20Github&fontSize=42&fontColor=ffffff&fontAlignY=36&animation=fadeIn" width="100%" alt="Welcome To My Github" />
+</div>
 
   <h2>Hi, I'm Abhinav Bijagare 👋</h2>
   <h3>IT Engineering Student | AI Developer | Full-Stack Web Developer</h3>
